@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personalized AI Tutor by Pavan Gowda N</title>
+<meta name="description" content="Reads a student’s written physics answer, names the misconception behind it, and draws the correction.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sub"><div class="in">
+<nav aria-label="Main"><a class="me" href="index.html">Pavan Gowda N</a><a href="index.html">Home</a><a href="projects.html" aria-current=page>Projects</a><a href="contact.html">Contact</a></nav>
+<h1>Personalized AI Tutor</h1>
+<p>Capstone, 2026, team of four</p>
+</div></header>
+<main>
+<section class="band"><div class="in">
+<div class="duo">
+<div>
+<p>A web tutor for Class 10 light. It reads a student’s written answer, names the misconception behind it, then draws the correction over the student’s own mistake.</p>
+<p>Our first version let the language model draw the diagrams, and rays missed the focus. So we split the work: the model reads what the student meant, and code computes where every ray goes.</p>
+<p>It also answers questions from a student’s own notes, cites the pages, and refuses topics the notes don’t cover.</p>
+<p>My commits centre on the written-answer grader: chain-of-thought prompts, student feedback, the question bank and the misconception tables.</p>
+<p class="tools"><b>Built with</b> React, FastAPI, PostgreSQL, Gemini with Mistral fallback, and local BGE embeddings</p>
+<a class="go" href="https://github.com/pratham-mk-10/PERSONALISED-AI-TUTOR">View the code on GitHub</a>
+</div>
+<figure style="margin:0">
+<svg viewBox="0 0 560 330" role="img" aria-label="Concave mirror diagram. The student’s ray reflects to C, the centre of curvature, drawn dashed in red. The correct ray reflects to F, the focus, as a solid line." class="fig">
+<path d="M20 170H520" stroke="var(--ink)" stroke-width="2"/>
+<path d="M497 50A320 320 0 0 1 497 290" transform="translate(-6)" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+<path d="M30 100H506" stroke="var(--ink)" stroke-width="2.5"/><path d="m262 91 18 9-18 9z" fill="var(--ink)"/>
+<path class="wrong" d="M506 100 104 190" fill="none" stroke-width="2.5" stroke-dasharray="11 8"/>
+<path class="right" d="M506 100 228 228" fill="none" stroke-width="3"/>
+<circle cx="194" cy="170" r="6" fill="var(--ink)"/><circle cx="354" cy="170" r="6" fill="var(--ink)"/>
+<text x="188" y="154" text-anchor="middle">C</text><text x="362" y="200" text-anchor="middle">F</text>
+<text x="34" y="86">Parallel ray</text><text x="28" y="222">Student’s idea</text><text x="212" y="262">Correct ray</text>
+</svg>
+<figcaption class="soft" style="margin-top:12px">A student writes that a concave mirror sends light to its centre of curvature. The tutor draws that ray dashed in red, and the correct one, through the focus, as a solid line.</figcaption>
+</figure>
+</div>
+<dl class="nums">
+<div><dt>misconceptions it can name</dt><dd>44</dd></div>
+<div><dt>wrong-answer runs given the exact expected tag</dt><dd>91.7%</dd></div>
+<div><dt>correct answers marked wrong</dt><dd>0</dd></div>
+<div><dt>questions passed when answering from notes</dt><dd>21 of 23</dd></div>
+</dl>
+<p class="soft">Measured on 9 December 2026 on small test sets the team wrote and labelled: 28 graded answers and 23 questions. It has not been tested with students yet.</p>
+<div class="next"><a href="projects.html">All projects</a><a href="negguard.html">Next: NegGuard</a></div>
+</div></section>
+</main>
+<footer><div class="in"><span>Pavan Gowda N, Bengaluru</span><a href="mailto:pavangowda49028@gmail.com">pavangowda49028@gmail.com</a><a href="https://github.com/dragon49028">GitHub</a><a href="https://www.linkedin.com/in/pavan-gowda-n-285b50303/">LinkedIn</a></div></footer>
+<script src="site.js"></script>
+</body>
+</html>
